@@ -1,4 +1,4 @@
-个人自用 pi 插件仓库。
+个人自用/自制 pi 插件仓库。
 
 pi install npm:pi-deepseek-search
 
